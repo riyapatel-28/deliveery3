@@ -1,0 +1,866 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mini Truck Booking Ahmedabad</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:#f3f4f6;
+}
+
+/* ---------------- HERO SECTION ---------------- */
+
+.hero{
+    position:relative;
+    height:650px;
+    background:linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)),
+    url('https://images.unsplash.com/photo-1586773860418-d37222d8fce3') center/cover no-repeat;
+    color:#fff;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:44px;
+    margin-bottom:20px;
+}
+
+.hero p{
+    max-width:900px;
+    font-size:18px;
+    line-height:1.6;
+    margin-bottom:25px;
+}
+
+.hero a{
+    color:#fff;
+    font-weight:bold;
+    text-decoration:none;
+    border-bottom:2px solid #fff;
+    padding-bottom:5px;
+}
+
+/* ---------------- BOOKING CARD ---------------- */
+
+.booking-card{
+    position:absolute;
+    bottom:-90px;
+    background:#fff;
+    width:85%;
+    border-radius:12px;
+    padding:25px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.15);
+}
+
+.location-box{
+    background:#f3f3f3;
+    padding:12px 18px;
+    border-radius:10px;
+    width:200px;
+    margin-bottom:20px;
+    font-weight:600;
+}
+
+.form-row{
+    display:flex;
+    gap:20px;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.form-group{
+    flex:1;
+    min-width:170px;
+}
+
+.form-group label{
+    font-size:14px;
+    font-weight:bold;
+}
+
+.form-group input, .form-group select{
+    width:100%;
+    padding:10px;
+    margin-top:5px;
+    border:none;
+    border-bottom:2px solid #ddd;
+    outline:none;
+}
+
+.btn{
+    background:linear-gradient(90deg, #6c63ff, #3f3dff);
+    color:#fff;
+    padding:15px 30px;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+    font-size:15px;
+}
+
+/* ---------------- VEHICLE SECTION ---------------- */
+
+.vehicle-section{
+    margin-top:150px;
+    text-align:center;
+    padding:60px 20px;
+}
+
+.vehicle-section h2{
+    font-size:28px;
+    margin-bottom:15px;
+}
+
+.tabs{
+    margin-bottom:40px;
+}
+
+.tabs span{
+    margin:0 20px;
+    cursor:pointer;
+    font-weight:600;
+}
+
+.tabs span:first-child{
+    border-bottom:3px solid black;
+    padding-bottom:5px;
+}
+
+.vehicle-cards{
+    display:flex;
+    justify-content:center;
+    gap:40px;
+    flex-wrap:wrap;
+}
+
+.vehicle-card{
+    background:#fff;
+    width:280px;
+    padding:30px;
+    border-radius:12px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.1);
+}
+
+.vehicle-card img{
+    width:150px;
+    margin-bottom:15px;
+}
+
+.vehicle-card h3{
+    margin:10px 0;
+}
+
+.vehicle-card p{
+    margin-bottom:10px;
+}
+
+.vehicle-card a{
+    color:#3f3dff;
+    font-size:14px;
+    text-decoration:none;
+}
+
+/* ---------------- ROUTE SECTION ---------------- */
+
+.route-section{
+    padding:60px 20px;
+}
+
+.route-section h2{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.routes-container{
+    background:#dfe3f1;
+    padding:40px;
+    border-radius:20px;
+    display:grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap:25px;
+}
+
+.route-card{
+    background:#fff;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0 4px 10px rgba(0,0,0,0.08);
+    font-size:14px;
+}
+
+.route-card strong{
+    display:block;
+    margin-top:5px;
+}
+
+
+/* ===== COMMON SECTION SPACING ===== */
+.section {
+    padding: 70px 20px;
+    text-align: center;
+}
+
+.section h2 {
+    font-size: 26px;
+    margin-bottom: 30px;
+    font-weight: 600;
+    color: #222;
+}
+
+
+/* ===== AREAS WE SERVE ===== */
+
+.areas {
+    font-size: 14px;
+    color: #555;
+    max-width: 900px;
+    margin: auto;
+    line-height: 28px;
+}
+
+.areas span {
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.areas span:hover {
+    color: #4f46e5;
+    font-weight: 600;
+}
+
+
+/* ===== APP DOWNLOAD SECTION ===== */
+
+.app-box {
+    background: linear-gradient(90deg, #cfd3ff, #f3d9ff);
+    padding: 40px;
+    border-radius: 18px;
+    max-width: 850px;
+    margin: auto;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+}
+
+.app-box h2 {
+    margin-bottom: 10px;
+}
+
+.app-box p {
+    font-size: 14px;
+    color: #333;
+}
+
+.app-box img {
+    width: 130px;
+    margin: 20px 0;
+}
+
+
+/* ===== OTHER SERVICES ===== */
+
+.services {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.service-card {
+    background: #f2f3fa;
+    padding: 30px;
+    border-radius: 14px;
+    width: 200px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.service-card img {
+    width: 60px;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+
+/* ===== TEXT CONTENT SECTION ===== */
+
+.text-content {
+    max-width: 900px;
+    margin: auto;
+    font-size: 14px;
+    line-height: 1.8;
+    color: #444;
+    text-align: left;
+}
+
+
+/* ===== LINKS SECTION ===== */
+
+.links {
+    font-size: 14px;
+    margin-top: 10px;
+}
+
+.links span {
+    color: #4f46e5;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.links span:hover {
+    text-decoration: underline;
+}
+
+/* FAQ */
+    .faq-container {
+      max-width: 800px;
+      margin: auto;
+      border-radius: 8px;
+      padding: 20px 30px;
+    }
+
+    .faq-title {
+      text-align: center;
+      font-size: 24px;
+      margin-bottom: 20px;
+      font-weight: bold;
+    }
+
+    .faq-item {
+      border-bottom: 1px solid #e0e0e0;
+    }
+
+    .faq-question {
+      width: 100%;
+      background: none;
+      border: none;
+      outline: none;
+      text-align: left;
+      padding: 16px 0;
+      font-size: 16px;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-weight: 500;
+    }
+
+    .faq-question::after {
+      content: "▾";
+      font-size: 18px;
+      transition: transform 0.3s ease;
+    }
+
+    .faq-question.active::after {
+      transform: rotate(180deg);
+    }
+
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.3s ease;
+      font-size: 14px;
+      color: #555;
+      padding-right: 10px;
+    }
+
+    .faq-answer p {
+      margin: 0 0 16px 0;
+    }
+
+/* FOOTER */
+.footer {
+  padding: 60px 80px;
+  background-color: #000;
+  color: #fff;
+}
+
+/* REMOVE UNDERLINE FROM ALL LINKS */
+.footer a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer a:hover {
+  text-decoration: none;
+}
+
+/* TOP */
+.top {
+  display: flex;
+  gap: 120px;
+}
+
+.left {
+  width: 320px;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.dashed {
+  border-top: 1px dashed #444;
+  margin: 20px 0;
+}
+
+.follow {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* SOCIALS */
+.socials {
+  display: flex;
+  gap: 12px;
+}
+
+.socials a {
+  width: 34px;
+  height: 34px;
+  background: #222;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #fff;
+  transition: background 0.3s ease;
+}
+
+.socials a:hover {
+  background: #f5b301;
+}
+
+/* DOWNLOAD */
+.download {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.scan {
+  font-size: 12px;
+  color: #aaa;
+  margin: 6px 0 14px;
+}
+
+.qr img {
+  background: #fff;
+  padding: 10px;
+  width: 150px;
+}
+
+/* RIGHT */
+.right {
+  display: flex;
+  gap: 90px;
+}
+
+.col h4 {
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+.col a {
+  display: block;
+  font-size: 13px;
+  color: #ccc;
+  margin-bottom: 12px;
+  transition: color 0.3s ease;
+}
+
+.col a:hover {
+  color: #f5b301;
+}
+
+/* CITIES */
+.cities {
+  margin-top: 70px;
+}
+
+.cities h3 {
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.city-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 50px;
+}
+
+.city-grid ul {
+  list-style: none;
+  padding: 0;
+}
+
+.city-grid li a {
+  font-size: 13px;
+  color: #ccc;
+  display: block;
+  margin-bottom: 12px;
+  transition: color 0.3s ease;
+}
+
+.city-grid li a:hover {
+  color: #f5b301;
+}
+
+/* LINE */
+.line {
+  border-top: 1px solid #333;
+  margin: 50px 0 30px;
+}
+
+/* BOTTOM */
+.bottom {
+  max-width: 900px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.bottom h5 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.bottom a {
+  color: #aaa;
+}
+
+.bottom a:hover {
+  color: #f5b301;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- HERO SECTION -->
+<section class="hero">
+    <h1>Reliable Online Mini Truck Booking in Ahmedabad</h1>
+    <p>
+        Looking for a reliable and affordable online truck booking service in Ahmedabad?
+        With economical rates, hassle-free and flexible options, Porter can be your go-to logistics provider.
+    </p>
+    <a href="#">Know more</a>
+
+    <div class="booking-card">
+
+
+        <div class="form-row">
+            <div class="form-group">
+                <label>Pickup Address *</label>
+                <input type="text" placeholder="Enter Pickup Location">
+            </div>
+            <div class="form-group">
+                <label>Drop Address *</label>
+                <input type="text" placeholder="Enter Drop Location">
+            </div>
+            <div class="form-group">
+                <label>Name *</label>
+                <input type="text" placeholder="Enter Name">
+            </div>
+            <div class="form-group">
+                <label>Phone Number *</label>
+                <input type="text" placeholder="Enter Mobile">
+            </div>
+            <div class="form-group">
+                <label>What best describes you? *</label>
+                <select>
+                    <option>Click To Choose</option>
+                    <option>Individual</option>
+                    <option>Business</option>
+                </select>
+            </div>
+
+            <a href="getFraeEstimatetruck.html"><button class="btn">Get Fare Estimate →</button></a>
+        </div>
+    </div>
+</section>
+
+
+<!-- VEHICLE SECTION -->
+<section class="vehicle-section">
+    <h2>Book Mini Trucks in Ahmedabad</h2>
+
+    <div class="tabs">
+        <span>Light (below 750kg)</span>
+        <span style="color:gray;">Heavy (above 750kg)</span>
+    </div>
+
+    <div class="vehicle-cards">
+        <div class="vehicle-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/743/743007.png">
+            <p>500kg</p>
+            <h3>3 Wheeler</h3>
+            <p>Starting from ₹160</p>
+            <a href="#">Know More</a>
+        </div>
+
+        <div class="vehicle-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/1995/1995476.png">
+            <p>750kg</p>
+            <h3>Tata Ace</h3>
+            <p>Starting from ₹205</p>
+            <a href="#">Know More</a>
+        </div>
+    </div>
+</section>
+
+
+<!-- ROUTE SECTION -->
+<section class="route-section">
+    <h2>Popular Long Distance Routes from Ahmedabad</h2>
+
+    <div class="routes-container">
+        <div class="route-card">to Sabar Kantha (112 Kms)<strong>fare from ₹2000</strong></div>
+        <div class="route-card">to Bharuch (112 Kms)<strong>fare from ₹4000</strong></div>
+        <div class="route-card">to Banas Kantha (216 Kms)<strong>fare from ₹2500</strong></div>
+        <div class="route-card">to Bhavnagar (171 Kms)<strong>fare from ₹2600</strong></div>
+        <div class="route-card">to Panch Mahals (124 Kms)<strong>fare from ₹2800</strong></div>
+        <div class="route-card">to Patan (129 Kms)<strong>fare from ₹2600</strong></div>
+        <div class="route-card">to Surat (129 Kms)<strong>fare from ₹5100</strong></div>
+        <div class="route-card">to Rajkot (215 Kms)<strong>fare from ₹4600</strong></div>
+        <div class="route-card">to Vadodara (111 Kms)<strong>fare from ₹2700</strong></div>
+        <div class="route-card">to Anand (77 Kms)<strong>fare from ₹1800</strong></div>
+        <div class="route-card">to Mehsana (75 Kms)<strong>fare from ₹1700</strong></div>
+        <div class="route-card">to Kachchh (376 Kms)<strong>fare from ₹9100</strong></div>
+    </div>
+</section>
+
+<!-- AREAS -->
+<section class="section">
+    <h2>Areas We Serve</h2>
+    <div class="areas">
+        <span>Aslali</span> • <span>Bapunagar</span> • <span>Bopal</span> • 
+        <span>CTM</span> • <span>Maninagar</span> • <span>Naroda</span> • 
+        <span>Odhav</span> • <span>Sarkhej</span> • <span>Thaltej</span>
+    </div>
+</section>
+
+<!-- APP -->
+<section class="section">
+    <div class="app-box">
+        <h2>Think Logistics, Think Porter!</h2>
+        <p>Get the Porter mobile app to start booking your orders!</p>
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=150x150&data=porter.in">
+        <p>Scan to download our app!</p>
+    </div>
+</section>
+
+<!-- OTHER SERVICES -->
+<section class="section">
+    <h2>Other Services to Choose From</h2>
+    <div class="services">
+        <div class="service-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2920/2920222.png">
+            <p>Packers and Movers</p>
+        </div>
+        <div class="service-card">
+            <img src="https://cdn-icons-png.flaticon.com/512/2972/2972185.png">
+            <p>Two Wheelers</p>
+        </div>
+    </div>
+</section>
+
+<!-- CONTENT -->
+<section class="section">
+    <h2>Truck for Goods Transportation in Ahmedabad</h2>
+    <div class="text-content">
+        Transport your goods hassle-free with Porter. Book trucks for business or personal goods anywhere in Ahmedabad.
+        With a truck just a few taps away, say goodbye to logistics hassles and trust Porter for smooth transportation.
+    </div>
+</section>
+
+<section class="section">
+    <h2>Sending Goods? - We've Got Ways</h2>
+    <div class="links">
+        <span>Packers & Movers</span> |
+        <span>Two-Wheeler Service</span> |
+        <span>Book Tata Ace</span> |
+        <span>Tempo Services</span>
+    </div>
+</section>
+
+
+<!-- FAQ -->
+<section class="faq">
+  <div class="faq-container">
+    <div class="faq-title">Frequently Asked Questions</div>
+
+    <div class="faq-item">
+      <button class="faq-question">What is Porter App?</button>
+      <div class="faq-answer">
+        <p>Porter is a logistics platform that helps transport goods using mini trucks and two-wheelers.</p>
+      </div>
+    </div>
+
+    <div class="faq-item">
+      <button class="faq-question">How do I use Porter App?</button>
+      <div class="faq-answer">
+        <p>You can book a vehicle, enter pickup & drop location, and track the delivery in real time.</p>
+      </div>
+    </div>
+
+  </div>
+
+</section>
+
+
+
+<footer class="footer">
+
+  <!-- TOP SECTION -->
+  <div class="top">
+
+    <!-- LEFT -->
+    <div class="left">
+      <h1 class="logo">PORTER°</h1>
+      <div class="dashed"></div>
+
+      <p class="follow">Follow us on</p>
+      <div class="socials">
+        <a href="https://facebook.com/porter" target="_blank">f</a>
+        <a href="https://twitter.com/porter" target="_blank">🐦</a>
+        <a href="https://instagram.com/porter" target="_blank">📷</a>
+        <a href="https://linkedin.com/company/porter" target="_blank">in</a>
+        <a href="https://youtube.com/@porter" target="_blank">▶</a>
+      </div>
+
+      <div class="dashed"></div>
+
+      <p class="download">Download our app now!</p>
+      <p class="scan">Scan the QR Code to download</p>
+
+      <div class="qr">
+        <a href="https://play.google.com/store/apps/details?id=com.porter" target="_blank">
+          <img src="https://api.qrserver.com/v1/create-qr-code/?size=160x160&data=porter" alt="Porter App QR Code">
+        </a>
+      </div>
+    </div>
+
+    <!-- RIGHT LINKS -->
+    <div class="right">
+
+      <div class="col">
+        <h4>Company</h4>
+        <a href="/about-us">About Us</a>
+        <a href="/careers">Careers</a>
+        <a href="/blog">Blog</a>
+      </div>
+
+      <div class="col">
+        <h4>Quick Links</h4>
+        <a href="/api-integrations">API Integrations</a>
+        <a href="/packers-movers">Packers & Movers</a>
+        <a href="/two-wheelers">Two Wheelers</a>
+        <a href="/trucks">Trucks</a>
+        <a href="/enterprise">Porter Enterprise</a>
+      </div>
+
+      <div class="col">
+        <h4>Support</h4>
+        <a href="/contact-us">Contact Us</a>
+        <a href="/privacy-policy">Privacy Policy</a>
+        <a href="/terms-of-service">Terms of Service</a>
+        <a href="/terms-ssi">Terms of Service - SSI</a>
+        <a href="/insurance-faqs">Insurance FAQs</a>
+        <a href="/driver-terms">Driver Partner Terms & Conditions</a>
+        <a href="/zero-tolerance">Zero Tolerance Policy</a>
+      </div>
+
+      <div class="col">
+        <h4>Countries</h4>
+        <a href="/uae">United Arab Emirates</a>
+        <a href="/turkey">Turkey</a>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- CITIES -->
+  <div class="cities">
+    <h3>Domestic Cities</h3>
+
+    <div class="city-grid">
+      <ul>
+        <li><a href="/cities/delhi-ncr">Delhi NCR</a></li>
+        <li><a href="/cities/chandigarh">Chandigarh</a></li>
+        <li><a href="/cities/ahmedabad">Ahmedabad</a></li>
+        <li><a href="/cities/coimbatore">Coimbatore</a></li>
+        <li><a href="/cities/visakhapatnam">Visakhapatnam</a></li>
+      </ul>
+
+      <ul>
+        <li><a href="/cities/hyderabad">Hyderabad</a></li>
+        <li><a href="/cities/jaipur">Jaipur</a></li>
+        <li><a href="/cities/surat">Surat</a></li>
+        <li><a href="/cities/kochi">Kochi</a></li>
+        <li><a href="/cities/trivandrum">Trivandrum</a></li>
+      </ul>
+
+      <ul>
+        <li><a href="/cities/bangalore">Bangalore</a></li>
+        <li><a href="/cities/chennai">Chennai</a></li>
+        <li><a href="/cities/nagpur">Nagpur</a></li>
+        <li><a href="/cities/ludhiana">Ludhiana</a></li>
+      </ul>
+
+      <ul>
+        <li><a href="/cities/mumbai">Mumbai</a></li>
+        <li><a href="/cities/kolkata">Kolkata</a></li>
+        <li><a href="/cities/lucknow">Lucknow</a></li>
+        <li><a href="/cities/nashik">Nashik</a></li>
+      </ul>
+
+      <ul>
+        <li><a href="/cities/vadodara">Vadodara</a></li>
+        <li><a href="/cities/indore">Indore</a></li>
+        <li><a href="/cities/pune">Pune</a></li>
+        <li><a href="/cities/kanpur">Kanpur</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="line"></div>
+
+  <!-- BOTTOM -->
+  <div class="bottom">
+    <h5>Registered Office:</h5>
+    <p>© 2025 SmartShift Logistics Solutions Pvt. Ltd.</p>
+    <p>
+      No. A-501, A-502, B-504, B-505 and B-506, Fifth Floor at Universal Business Park,
+      Chandivali Farm Road, off. Saki Vihar Road, Andheri (East), Mumbai, Maharashtra - 400072
+    </p>
+    <p>CIN: U74999MH2014PTC306120</p>
+    <p>Email: <a href="mailto:help@theporter.in">help@theporter.in</a></p>
+    <p>Phone: <a href="tel:08044104410">080 4410 4410</a></p>
+  </div>
+
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Choose City</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+}
+
+/* Button */
+.city-btn{
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 12px;
+    background: #fff;
+    border: 1px solid #ddd;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+/* Modal */
+.modal{
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.4);
+    justify-content: center;
+    align-items: center;
+    z-index: 999;
+}
+
+.modal-content{
+    background: #f2f2f2;
+    width: 90%;
+    max-width: 1100px;
+    padding: 30px;
+    border-radius: 15px;
+    position: relative;
+}
+
+.modal h2{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 28px;
+}
+
+/* Close Button */
+.close{
+    position: absolute;
+    right: 20px;
+    top: 15px;
+    font-size: 22px;
+    cursor: pointer;
+}
+
+/* Grid */
+.city-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+/* City Card */
+.city-card{
+    text-decoration: none;
+    color: black;
+    transition: 0.3s;
+}
+
+.city-card img{
+    width: 110px;
+    height: 110px;
+    object-fit: cover;
+    border-radius: 16px;
+    transition: 0.3s;
+}
+
+.city-card p{
+    margin-top: 8px;
+    font-weight: 500;
+}
+
+/* Hover */
+.city-card:hover img{
+    transform: scale(1.08);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.city-card:hover{
+    color: #007bff;
+}
+</style>
+</head>
+<body>
+
+<button class="city-btn" onclick="openModal()">
+📍 Ahmedabad ▼
+</button>
+
+<div class="modal" id="cityModal">
+    <div class="modal-content">
+        <span class="close" onclick="closeModal()">✖</span>
+        <h2>Choose your city</h2>
+
+        <div class="city-grid">
+
+            <!-- All Cities -->
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?ahmedabad" alt=""><p>Ahmedabad</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?bangalore" alt=""><p>Bangalore</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?chandigarh" alt=""><p>Chandigarh</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?chennai" alt=""><p>Chennai</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?coimbatore" alt=""><p>Coimbatore</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?delhi" alt=""><p>Delhi</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?hyderabad" alt=""><p>Hyderabad</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?indore" alt=""><p>Indore</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?jaipur" alt=""><p>Jaipur</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?kanpur" alt=""><p>Kanpur</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?kochi" alt=""><p>Kochi</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?kolkata" alt=""><p>Kolkata</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?lucknow" alt=""><p>Lucknow</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?ludhiana" alt=""><p>Ludhiana</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?mumbai" alt=""><p>Mumbai</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?nagpur" alt=""><p>Nagpur</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?nashik" alt=""><p>Nashik</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?pune" alt=""><p>Pune</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?surat" alt=""><p>Surat</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?trivandrum" alt=""><p>Trivandrum</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?vadodara" alt=""><p>Vadodara</p></a>
+            <a href="#" class="city-card"><img src="https://source.unsplash.com/200x200/?visakhapatnam" alt=""><p>Visakhapatnam</p></a>
+
+        </div>
+    </div>
+</div>
+
+<script>
+function openModal(){
+    document.getElementById("cityModal").style.display = "flex";
+}
+
+function closeModal(){
+    document.getElementById("cityModal").style.display = "none";
+}
+
+window.onclick = function(event) {
+    let modal = document.getElementById("cityModal");
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>

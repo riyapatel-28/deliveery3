@@ -1,0 +1,767 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Porter Enterprise</title>
+<link rel="stylesheet" href="/css/style.css">
+
+<style>
+
+/* RESET */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* HERO SECTION */
+.hero{
+    background: linear-gradient(135deg,#0d0b52,#2b0d77);
+    color:white;
+    padding:80px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+
+.hero-left{
+    max-width:550px;
+}
+
+.badge{
+    display:inline-block;
+    background:#3a327f;
+    padding:8px 16px;
+    border-radius:8px;
+    font-size:14px;
+    margin-bottom:20px;
+}
+
+.hero-left h1{
+    font-size:40px;
+    line-height:1.3;
+    margin-bottom:20px;
+}
+
+.hero-left p{
+    color:#ffcc00;
+    font-weight:600;
+}
+
+/* FORM */
+.form-box{
+    background:#f4f4f4;
+    padding:30px;
+    border-radius:15px;
+    width:320px;
+}
+
+.form-box h3{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.form-box input{
+    width:100%;
+    padding:12px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:6px;
+}
+
+.form-box button{
+    width:100%;
+    padding:12px;
+    border:none;
+    background:#4e4eff;
+    color:white;
+    border-radius:6px;
+    cursor:pointer;
+    font-weight:bold;
+    transition:.3s;
+}
+
+.form-box button:hover{
+    background:#2f2fff;
+}
+
+/* CLIENT SECTION */
+.clients{
+    padding:60px 0;
+    background:#f0f0f0;
+    text-align:center;
+}
+
+.clients h2{
+    margin-bottom:40px;
+}
+
+/* CAROUSEL */
+.carousel{
+    overflow:hidden;
+    position:relative;
+    width:100%;
+}
+
+.carousel-track{
+    display:flex;
+    gap:60px;
+    animation: scroll 20s linear infinite;
+}
+
+.carousel img{
+    height:60px;
+    object-fit:contain;
+}
+
+/* Animation */
+@keyframes scroll{
+    0%{ transform: translateX(0); }
+    100%{ transform: translateX(-50%); }
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+        gap:40px;
+    }
+}
+
+.features {
+    background: #0a0f3c;
+    padding: 80px 8%;
+    color: white;
+}
+
+.section-title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 50px;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+}
+
+.feature-card {
+    background: #1a1f5a;
+    border-radius: 15px;
+    padding: 25px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    transition: 0.4s ease;
+    opacity: 0;
+    transform: translateY(40px);
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+}
+
+.feature-content h3 {
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.feature-content p {
+    font-size: 14px;
+    color: #cfcfcf;
+    margin-bottom: 20px;
+}
+
+.feature-image {
+    background: #ffffff;
+    padding: 15px;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.feature-image img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+ .review-carousel {
+    display: flex;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    gap: 20px;
+    padding: 20px;
+  }
+
+  .review-card {
+    flex: 0 0 300px;
+    background: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    min-height: 200px;
+    position: relative;
+  }
+
+  .review-card h3 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+  }
+
+  .review-card span {
+    display: block;
+    font-size: 14px;
+    color: #777;
+    margin-bottom: 10px;
+  }
+
+  .review-card .rating {
+    color: #ffb400;
+    font-weight: bold;
+  }
+
+  .review-card p {
+    font-size: 15px;
+    color: #333;
+  }
+
+  /* Optional scrollbar styling */
+  .review-carousel::-webkit-scrollbar {
+    height: 8px;
+  }
+  .review-carousel::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+  }
+  .review-carousel::-webkit-scrollbar-track {
+    background: #f4f4f4;
+  }
+
+  /* INDUSTRIES SECTION */
+.industries {
+    padding: 80px 8%;
+    background: #f5f5f5;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.section-subtitle {
+    margin-bottom: 50px;
+    color: #444;
+}
+
+.industries-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+/* Image Grid */
+.industry-images {
+    display: grid;
+    grid-template-columns: repeat(3, 120px);
+    gap: 12px;
+}
+
+.industry-images img {
+    width: 120px;
+    height: 100px;
+    object-fit: cover;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.industry-images img:hover {
+    transform: scale(1.05);
+}
+
+/* Purple Box */
+.industry-box {
+    background: linear-gradient(135deg,#6b5cff,#4b3ecf);
+    padding: 30px;
+    border-radius: 10px;
+    transform: skewY(-4deg);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+.industry-list {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    transform: skewY(4deg);
+}
+
+.industry-list div {
+    padding: 8px 10px;
+    border-bottom: 1px solid rgba(255,255,255,0.3);
+    color: white;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+
+/* QUERY SECTION */
+.query-section {
+    padding: 80px 8%;
+    background: #f5f5f5;
+    text-align: center;
+}
+
+.query-box {
+    margin-top: 40px;
+    background: white;
+    padding: 40px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    flex-wrap: wrap;
+}
+
+.query-left img {
+    max-width: 250px;
+}
+
+.query-right {
+    max-width: 500px;
+    text-align: left;
+}
+
+.highlight {
+    color: #5a4cff;
+    font-weight: bold;
+}
+
+.btn {
+    margin-top: 20px;
+    padding: 12px 24px;
+    background: linear-gradient(90deg,#6b5cff,#4b3ecf);
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    opacity: 0.85;
+}
+
+/* Responsive */
+@media(max-width:900px) {
+    .industries-content {
+        flex-direction: column;
+    }
+
+    .query-box {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .query-right {
+        text-align: center;
+    }
+}
+
+.success-box {
+    display: none;
+    text-align: center;
+}
+
+.success-box img {
+    width: 80px;
+    margin-bottom: 20px;
+}
+
+.success-box h3 {
+    margin-bottom: 10px;
+    color: #2f2fff;
+}
+
+.success-box p {
+    color: #555;
+    margin-bottom: 20px;
+}
+
+.success-box button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #4e4eff;
+    color: white;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.error {
+    color: red;
+    font-size: 12px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.success-box {
+    display: none;
+    text-align: center;
+}
+
+</style>
+</head>
+<body>
+
+<!-- HERO -->
+<section class="hero">
+    <div class="hero-left">
+        <div class="badge">PORTER ENTERPRISE</div>
+        <h1>Reliable Goods Transportation Services, truly controlled by you</h1>
+        <p>Hassle-Free Enterprise Logistics | Centralised Management | Transparent Operations & Full Control</p>
+    </div>
+
+<div class="form-box">
+
+    <!-- FORM SECTION -->
+    <form id="contactForm">
+
+        <div id="formSection">
+            <h3>Fill Out For More Details</h3>
+
+            <input type="text" id="name" placeholder="Enter your Name*">
+            <small class="error" id="nameError"></small>
+
+            <input type="text" id="company" placeholder="Enter your Company Name*">
+            <small class="error" id="companyError"></small>
+
+            <input type="text" id="phone" placeholder="Enter your Phone Number*">
+            <small class="error" id="phoneError"></small>
+
+            <input type="email" id="email" placeholder="Enter your Email ID*">
+            <small class="error" id="emailError"></small>
+
+            <button type="submit">Get in Touch</button>
+        </div>
+
+    </form>
+
+    <!-- SUCCESS SECTION -->
+    <div id="successSection" class="success-box">
+        <img src="images/tick.png" alt="Success">
+        <h3>Thank you for contacting us</h3>
+        <p>We will get back to you shortly</p>
+        <button id="resetBtn">Get Another Quote</button>
+    </div>
+
+</div>
+</section>
+
+<!-- CLIENTS -->
+<section class="clients">
+    <h2>Our Clients</h2>
+
+    <div class="carousel">
+        <div class="carousel-track" id="carouselTrack">
+            <!-- Logos (Duplicate for smooth infinite scroll) -->
+            <img src="https://via.placeholder.com/120x60?text=Bakingo">
+            <img src="https://via.placeholder.com/120x60?text=Cars24">
+            <img src="https://via.placeholder.com/120x60?text=Furlenco">
+            <img src="https://via.placeholder.com/120x60?text=Nananna">
+            <img src="https://via.placeholder.com/120x60?text=NewMe">
+            <img src="https://via.placeholder.com/120x60?text=Olio">
+
+            <!-- Duplicate logos for infinite effect -->
+            <img src="https://via.placeholder.com/120x60?text=Bakingo">
+            <img src="https://via.placeholder.com/120x60?text=Cars24">
+            <img src="https://via.placeholder.com/120x60?text=Furlenco">
+            <img src="https://via.placeholder.com/120x60?text=Nananna">
+            <img src="https://via.placeholder.com/120x60?text=NewMe">
+            <img src="https://via.placeholder.com/120x60?text=Olio">
+        </div>
+    </div>
+</section>
+
+
+<!----->
+<section class="features">
+    <h2 class="section-title">Key Features We Offer</h2>
+
+    <div class="features-grid">
+
+        <!-- Card 1 -->
+        <div class="feature-card">
+            <div class="feature-content">
+                <h3>Unified Trip Details</h3>
+                <p>Check all your goods transportation trip information in the city.</p>
+            </div>
+            <div class="feature-image">
+                <img src="images/trip-details.png" alt="Trip Details">
+            </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="feature-card">
+            <div class="feature-content">
+                <h3>Payments through Prepaid Wallet</h3>
+                <p>No cash reimbursement hassles, as all trips are prepaid.</p>
+            </div>
+            <div class="feature-image">
+                <img src="images/wallet-payment.png" alt="Wallet Payment">
+            </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="feature-card">
+            <div class="feature-content">
+                <h3>Complete Clarity and Control</h3>
+                <p>Monitor wallet usage with full visibility.</p>
+            </div>
+            <div class="feature-image">
+                <img src="images/wallet-balance.png" alt="Wallet Balance">
+            </div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="feature-card">
+            <div class="feature-content">
+                <h3>Multi-User Access</h3>
+                <p>Add, remove, activate, or deactivate users to maintain unified logistics operations.</p>
+            </div>
+            <div class="feature-image">
+                <img src="images/multi-user.png" alt="Multi User">
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="stats">
+  <h2>And thanks to you, we are growing each & every day!</h2>
+
+  <div class="stats-grid">
+    <div><strong>3</strong><p>Countries</p></div>
+    <div><strong>15 Lakh+</strong><p>Driver Partners</p></div>
+    <div><strong>1 Crore+</strong><p>Customers</p></div>
+    <div><strong>10 Crore+</strong><p>Trips</p></div>
+  </div>
+</section>
+
+
+<h2>Some words from our happy customers!</h2>
+
+<div class="review-carousel" id="reviewCarousel">
+  <div class="review-card">
+    <h3>Vikas</h3>
+    <span>Bangalore | <span class="rating">5.0 ★</span></span>
+    <p>"Porter's team was punctual, caring, and highly professional. Their self-sufficiency and humility impressed me, along with great customer support. Thank you!"</p>
+  </div>
+  <div class="review-card">
+    <h3>Syamantak Mitra</h3>
+    <span>Hyderabad | <span class="rating">4.0 ★</span></span>
+    <p>"Smooth experience with Porter's packers and movers! The team was fantastic, handling every detail. Highly recommend their services!"</p>
+  </div>
+  <div class="review-card">
+    <h3>Praveen Ketoli</h3>
+    <span>Pune | <span class="rating">5.0 ★</span></span>
+    <p>"Grateful for the punctuality and enthusiasm of the team. They handled items gently, took great care, and placed everything perfectly."</p>
+  </div>
+  <div class="review-card">
+    <h3>Virat Maun</h3>
+    <span>Delhi | <span class="rating">5.0 ★</span></span>
+    <p>"Top-notch service! Packing, dismantling, handling, transportation, and re-assembling were excellent. Shifting homes felt incredibly easy. Kudos to the team!"</p>
+  </div>
+</div>
+
+
+<section class="industries">
+    <div class="container">
+
+        <h2 class="section-title">INDUSTRIES WE SERVE</h2>
+        <p class="section-subtitle">
+            With unmatched expertise and experience in handling diverse goods & consignments,
+        </p>
+
+        <div class="industries-content">
+
+            <!-- LEFT IMAGE GRID -->
+            <div class="industry-images">
+                <img src="images/img1.jpg" alt="">
+                <img src="images/img2.jpg" alt="">
+                <img src="images/img3.jpg" alt="">
+                <img src="images/img4.jpg" alt="">
+                <img src="images/img5.jpg" alt="">
+                <img src="images/img6.jpg" alt="">
+            </div>
+
+            <!-- RIGHT PURPLE BOX -->
+            <div class="industry-box">
+                <div class="industry-list">
+                    <div>Electronics & Appliances</div>
+                    <div>F&Vs & Processed Foods</div>
+                    <div>Construction Materials</div>
+                    <div>Efficient Logistics</div>
+                    <div>Chemicals & Pharmaceuticals</div>
+                    <div>Furnitures</div>
+                    <div>E-Commerce</div>
+                    <div>FMCG</div>
+                </div>
+            </div>
+
+        </div>
+
+    </div>
+</section>
+
+
+<!-- QUERY SECTION -->
+<section class="query-section">
+    <h2>FOR ANY MORE QUERY</h2>
+
+    <div class="query-box">
+        <div class="query-left">
+            <img src="images/truck-illustration.png" alt="Truck">
+        </div>
+
+        <div class="query-right">
+            <p>
+                Reach us on <span class="highlight">9667309777</span> today to know more about us and get benefits from our managed services offering. Our expert team will be happy to know more about your business and recommend the best possible solutions tailored to your logistics needs.
+            </p>
+
+            <button class="btn">REQUEST CALLBACK</button>
+        </div>
+    </div>
+</section>
+
+<!-- FAQ -->
+<div id="faq"></div>
+<script src="section.js"></script>
+
+<div id="footer"></div>
+<script src="footer.js"></script>
+
+<script>
+// Optional: Pause animation on hover
+const track = document.getElementById('carouselTrack');
+
+track.addEventListener('mouseenter', () => {
+    track.style.animationPlayState = 'paused';
+});
+
+track.addEventListener('mouseleave', () => {
+    track.style.animationPlayState = 'running';
+});
+
+
+const cards = document.querySelectorAll('.feature-card');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if(entry.isIntersecting){
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+        }
+    });
+}, {
+    threshold: 0.2
+});
+
+cards.forEach(card => {
+    observer.observe(card);
+});
+const submitBtn = document.getElementById("submitBtn");
+
+
+
+
+//
+const form = document.getElementById("contactForm");
+const successSection = document.getElementById("successSection");
+const formSection = document.getElementById("formSection");
+const resetBtn = document.getElementById("resetBtn");
+
+form.addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    // Get values
+    const name = document.getElementById("name").value.trim();
+    const company = document.getElementById("company").value.trim();
+    const phone = document.getElementById("phone").value.trim();
+    const email = document.getElementById("email").value.trim();
+
+    // Error elements
+    const nameError = document.getElementById("nameError");
+    const companyError = document.getElementById("companyError");
+    const phoneError = document.getElementById("phoneError");
+    const emailError = document.getElementById("emailError");
+
+    // Clear previous errors       
+    nameError.textContent = "";
+    companyError.textContent = "";
+    phoneError.textContent = "";
+    emailError.textContent = "";
+
+    let isValid = true;
+
+    // Name validation
+    if (name === "") {
+        nameError.textContent = "Name is required";
+        isValid = false;
+    }
+
+    // Company validation
+    if (company === "") {
+        companyError.textContent = "Company name is required";
+        isValid = false;
+    }
+
+    // Phone validation (10 digits only)
+    const phonePattern = /^[0-9]{10}$/;
+    if (!phonePattern.test(phone)) {
+        phoneError.textContent = "Enter valid 10 digit phone number";
+        isValid = false;
+    }
+
+    // Email validation
+    const emailPattern = /^[^ ]+@[^ ]+\.[a-z]{2,3}$/;
+    if (!emailPattern.test(email)) {
+        emailError.textContent = "Enter valid email address";
+        isValid = false;
+    }
+
+    // If everything is valid
+    if (isValid) {
+        formSection.style.display = "none";
+        successSection.style.display = "block";
+        form.reset();
+    }
+});
+
+// Reset button
+resetBtn.addEventListener("click", function() {
+    successSection.style.display = "none";
+    formSection.style.display = "block";
+});
+
+</script>
+
+</body>
+</html>

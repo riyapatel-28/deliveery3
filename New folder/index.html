@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Porter – Delivery Aapki, Transport Hamara</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0,0,0,0.5);
+}
+
+.modal-content {
+  background: #fff;
+  width: 400px;
+  margin: 10% auto;
+  padding: 20px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.option {
+  padding: 15px;
+  margin: 10px 0;
+  background: #f2f2f2;
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.option:hover {
+  background: #ddd;
+}
+
+.close {
+  float: right;
+  font-size: 24px;
+  cursor: pointer;
+}
+</style>
+</head>
+<body>
+<!-- NAVBAR -->
+<header class="navbar">
+  <div class="logo">
+    <a href="index.html">PORTER°</a>
+  </div>
+  <nav>
+    <a href="enterprise.html">For Enterprise</a>
+    <a href="driver-partner.html">Driver Partner</a>
+    <a href="support.html">Support</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Delivery Aapki,<br><span>Transport Hamara</span></h1>
+
+    <div class="estimate-box">
+      <div class="city">
+        📍 <a href="/navbar/city.html">Ahmedabad</a>
+      </div>
+
+      <div class="services">
+        <a href="/navbar/truck.html" class="service-card">
+          🚚
+          <p>Truck</p>
+        </a>
+
+        <a href="/navbar/two-wheeler.html" class="service-card">
+          🏍️
+          <p>Two Wheeler</p>
+        </a>
+
+        <a href="/navbar/packers-movers.html" class="service-card">
+          📦
+          <p>Packers & Movers</p>
+        </a>
+
+         <a href="#" class="estimate-btn" onclick="openModal()">
+            Get an Estimate<br>
+           <small>(takes ~2 mins)</small>
+         </a>
+      </div>
+    </div>
+  </div>
+</section>
+<!-- SERVICES -->
+<div class="services">
+
+    <div class="card card1">
+        <div class="badge">Porter Enterprise</div>
+        <h3>Streamlining operations to drive business growth</h3>
+        <div class="arrow" onclick="cardClick('Enterprise')">
+            ➜
+        </div>
+    </div>
+
+    <div class="card card2">
+        <div class="badge">API Integration</div>
+        <h3>Automate the transportation of your goods by integrating our APIs</h3>
+        <div class="arrow" onclick="cardClick('API Integration')">
+            ➜
+        </div>
+    </div>
+
+    <div class="card card3">
+        <div class="badge">Two-Wheelers</div>
+        <h3>Reliable goods transportation services for up to 20 kg</h3>
+        <div class="arrow" onclick="cardClick('Two-Wheelers')">
+            ➜
+        </div>
+    </div>
+
+    <div class="card card4">
+        <div class="badge">Trucks</div>
+        <h3>Hassle-free goods transportation up to 2500 kg</h3>
+        <div class="arrow" onclick="cardClick('Trucks')">
+            ➜
+        </div>
+    </div>
+
+    <div class="card card5">
+        <div class="badge">Packers & Movers</div>
+        <h3>House shifting hai? Ho Jayega</h3>
+        <div class="arrow" onclick="cardClick('Packers & Movers')">
+            ➜
+        </div>
+    </div>
+
+</div>
+
+<!-- STATS -->
+<section class="stats">
+  <h2>And thanks to you, we are growing each & every day!</h2>
+
+  <div class="stats-grid">
+    <div><strong>3</strong><p>Countries</p></div>
+    <div><strong>15 Lakh+</strong><p>Driver Partners</p></div>
+    <div><strong>1 Crore+</strong><p>Customers</p></div>
+    <div><strong>10 Crore+</strong><p>Trips</p></div>
+  </div>
+
+  <blockquote>
+    “On-demand intra-city logistics provider Porter has raised ₹750 crore in a
+    Series E funding round led by Tiger Global Management and Vitruvian Partners.
+    The latest funding round valued the startup at ₹3,750 crore.”
+  </blockquote>
+
+  <a
+    href="https://www.bwdisrupt.com/article/porter-offers-liquidation-of-esop-worth-inr-50-cr-to-employees-463157"
+    target="_blank"
+    class="news-link"
+  >
+    <span class="news-icon">📰</span>
+    Read Article
+    <span class="redirect-icon">↗</span>
+  </a>
+</section>
+
+<!-- FAQ -->
+<div id="faq"></div>
+<script src="section.js"></script>
+
+<div id="footer"></div>
+<script src="footer.js"></script>
+
+<!-- Modal -->
+<div id="estimateModal" class="modal">
+  <div class="modal-content">
+    <span class="close" onclick="closeModal()">&times;</span>
+
+    <div class="option" onclick="goToPage('/navbar/truck.html')">
+      🚚 Truck
+    </div>
+
+    <div class="option" onclick="goToPage('/navbar/two-wheeler.html')">
+      🏍️ Two Wheeler
+    </div>
+
+    <div class="option" onclick="goToPage('/navbar/packers-movers.html')">
+      📦 Packers & Movers
+    </div>
+
+  </div>
+</div>
+<script>
+function openModal() {
+  document.getElementById("estimateModal").style.display = "block";
+}
+
+function closeModal() {
+  document.getElementById("estimateModal").style.display = "none";
+}
+
+function goToPage(page) {
+  window.location.href = page;
+}
+</script>
+<script src="js/script.js"></script>
+</body>
+</html>

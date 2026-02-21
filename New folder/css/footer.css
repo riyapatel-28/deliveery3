@@ -1,0 +1,165 @@
+* FOOTER */
+.footer {
+  padding: 60px 80px;
+  background-color: #000;
+  color: #fff;
+}
+
+/* REMOVE UNDERLINE FROM ALL LINKS */
+.footer a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.footer a:hover {
+  text-decoration: none;
+}
+
+/* TOP */
+.top {
+  display: flex;
+  gap: 120px;
+}
+
+.left {
+  width: 320px;
+}
+
+.logo {
+  font-size: 30px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.dashed {
+  border-top: 1px dashed #444;
+  margin: 20px 0;
+}
+
+.follow {
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+/* SOCIALS */
+.socials {
+  display: flex;
+  gap: 12px;
+}
+
+.socials a {
+  width: 34px;
+  height: 34px;
+  background: #222;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 14px;
+  color: #fff;
+  transition: background 0.3s ease;
+}
+
+.socials a:hover {
+  background: #f5b301;
+}
+
+/* DOWNLOAD */
+.download {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.scan {
+  font-size: 12px;
+  color: #aaa;
+  margin: 6px 0 14px;
+}
+
+.qr img {
+  background: #fff;
+  padding: 10px;
+  width: 150px;
+}
+
+/* RIGHT */
+.right {
+  display: flex;
+  gap: 90px;
+}
+
+.col h4 {
+  font-size: 15px;
+  margin-bottom: 16px;
+}
+
+.col a {
+  display: block;
+  font-size: 13px;
+  color: #ccc;
+  margin-bottom: 12px;
+  transition: color 0.3s ease;
+}
+
+.col a:hover {
+  color: #f5b301;
+}
+
+/* CITIES */
+.cities {
+  margin-top: 70px;
+}
+
+.cities h3 {
+  font-size: 16px;
+  margin-bottom: 24px;
+}
+
+.city-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 50px;
+}
+
+.city-grid ul {
+  list-style: none;
+  padding: 0;
+}
+
+.city-grid li a {
+  font-size: 13px;
+  color: #ccc;
+  display: block;
+  margin-bottom: 12px;
+  transition: color 0.3s ease;
+}
+
+.city-grid li a:hover {
+  color: #f5b301;
+}
+
+/* LINE */
+.line {
+  border-top: 1px solid #333;
+  margin: 50px 0 30px;
+}
+
+/* BOTTOM */
+.bottom {
+  max-width: 900px;
+  font-size: 12px;
+  color: #aaa;
+}
+
+.bottom h5 {
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.bottom a {
+  color: #aaa;
+}
+
+.bottom a:hover {
+  color: #f5b301;
+}
